@@ -1,0 +1,17 @@
+# Ignore all user data JSON files but keep the template
+/data/*.json
+!/data/template.json
+
+# Python
+__pycache__/
+*.pyc
+env/
+venv/
+.venv/
+*.egg-info/
+
+# Editor / OS
+.DS_Store
+*.swp
+.idea/
+.vscode/

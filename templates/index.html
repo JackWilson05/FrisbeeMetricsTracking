@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Workout Dashboard</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="/static/css/styles.css" />
+  <!-- Chart.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Workout Dashboard</h1>
+
+    <section class="user-section">
+      <label for="username">Username (letters, numbers, underscore):</label>
+      <input id="username" placeholder="alice" />
+      <button id="load-user">Load / Create</button>
+      <div id="user-message" class="muted"></div>
+    </section>
+
+    <section class="add-section card">
+      <h2>Add entry</h2>
+      <form id="add-form">
+        <label for="category-select">Category</label>
+        <select id="category-select"></select>
+
+        <label for="date-input">Date</label>
+        <input id="date-input" type="date" required />
+
+        <div id="metric-fields"></div>
+
+        <button type="submit">Add</button>
+      </form>
+    </section>
+
+    <section class="remove-section card">
+      <h2>Remove entry</h2>
+      <label for="remove-category">Category</label>
+      <select id="remove-category"></select>
+      <label for="remove-date">Date (YYYY-MM-DD)</label>
+      <input id="remove-date" type="date" />
+      <button id="remove-btn">Remove</button>
+      <div id="remove-msg" class="muted"></div>
+    </section>
+
+    <section class="chart-section card">
+      <h2>Chart</h2>
+      <div class="controls">
+        <label for="chart-category">Category</label>
+        <select id="chart-category"></select>
+
+        <label for="chart-metric">Metric</label>
+        <select id="chart-metric"></select>
+
+        <label for="start-date">Start</label>
+        <input id="start-date" type="date" />
+
+        <label for="end-date">End</label>
+        <input id="end-date" type="date" />
+
+        <button id="update-chart">Update</button>
+      </div>
+      <canvas id="chart" width="800" height="300"></canvas>
+    </section>
+  </div>
+
+  <script src="/static/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+{
+  "weightlifting": {
+    "YYYY-MM-DD": {
+      "bench_max": 0.0,
+      "pushups_max": 0.0,
+      "weighted_squat_max": 0.0,
+      "bodyweight_squat_max": 0.0,
+      "deadlift_max": 0.0,
+      "glute_bridge_max": 0.0
+    }
+  },
+  "agility_speed": {
+    "YYYY-MM-DD": {
+      "40_yard_time": 0.0,
+      "shuttle_run_time": 0.0,
+      "box_shuffle_time": 0.0
+    }
+  },
+  "endurance": {
+    "YYYY-MM-DD": {
+      "mile_time": "0:00"
+    }
+  },
+  "disc_skills": {
+    "YYYY-MM-DD": {
+      "rotations_per_second": 0.0,
+      "acc_stats": {
+        "flick": {
+          "flat_acc": 0.0,
+          "IO_acc": 0.0,
+          "OI_acc": 0.0
+        },
+        "backhand": {
+          "flat_acc": 0.0,
+          "IO_acc": 0.0,
+          "OI_acc": 0.0
+        }
+      }
+    }
+  }
+}
